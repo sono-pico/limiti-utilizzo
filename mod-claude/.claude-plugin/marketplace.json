@@ -1,0 +1,5 @@
+{
+  "name": "limiti-locali",
+  "owner": { "name": "locale" },
+  "plugins": [{ "name": "usage-limits", "source": "./" }]
+}

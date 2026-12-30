@@ -1,0 +1,23 @@
+{
+  "name": "limiti-utilizzo",
+  "displayName": "Limiti di utilizzo",
+  "description": "Scheda compatta con i limiti di utilizzo di Claude, Codex e Gemini, sempre visibile in basso a sinistra.",
+  "version": "0.2.1",
+  "publisher": "locale",
+  "license": "UNLICENSED",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "views": {
+      "explorer": [
+        { "type": "webview", "id": "limitiUtilizzo.view", "name": "Limiti di utilizzo" }
+      ]
+    },
+    "commands": [
+      { "command": "limitiUtilizzo.refresh", "title": "Limiti di utilizzo: aggiorna" },
+      { "command": "limitiUtilizzo.show", "title": "Limiti di utilizzo: mostra" }
+    ]
+  }
+}

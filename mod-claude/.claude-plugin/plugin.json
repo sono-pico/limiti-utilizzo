@@ -1,0 +1,6 @@
+{
+  "name": "usage-limits",
+  "version": "0.1.0",
+  "description": "Pannello laterale con i limiti di utilizzo in tempo reale: Claude sopra, Codex sotto",
+  "types": "./types/index.d.ts"
+}
